@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>ЕНТ и поступление в AITU</title>
+<meta name="claude:search" content="Учебный сайт на русском для подготовки к ЕНТ после колледжа (ЕНТ ТиПО) и к полному ЕНТ, а также к поступлению в Astana IT University. Внутри: выбор маршрута, теория по шести предметам, тренажёр и пробный экзамен с таймером, план на 20 недель, калькулятор баллов. Выглядит как бланк ответов в малиновом цвете.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;800&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+/* Идея: бланк ответов. Малиновая печать, белая бумага, графитовый карандаш, жёлтый карандаш как акцент. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#1a1014);--ink:light-dark(#24202a,#f6ecef);--soft:light-dark(#6a5f69,#c3aeb6);--field:light-dark(#fdeaf0,#2a171e);--line:light-dark(#efb6c8,#5b2c3c);--red:light-dark(#b3123f,#ff7d9f);--hero:light-dark(#b3123f,#7a0f2f);--pen:#ffc629;--ok:light-dark(#0c7a55,#5fd6a6);--fill:light-dark(#24202a,#f6ecef)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Golos Text",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}.in{max-width:1180px;margin:auto}
+h1{font-size:clamp(32px,5.4vw,52px);line-height:1.05;font-weight:800;margin:0 0 14px;text-wrap:balance}h2{font-size:clamp(25px,3.4vw,36px);line-height:1.12;font-weight:800;margin:0 0 14px;text-wrap:balance}h3{font-size:20px;line-height:1.25;margin:26px 0 8px}
+p,li{max-width:70ch}a{color:var(--red)}ul,ol{padding-left:22px}li{margin:5px 0}
+button,select,input,textarea{font:inherit;color:inherit;font-size:16px}button,.btn{min-height:44px;padding:9px 18px;border-radius:24px;border:2px solid var(--red);background:transparent;color:var(--red);font-weight:600;cursor:pointer;text-decoration:none;display:inline-block}
+.pri{background:var(--pen);border-color:var(--pen);color:#24202a}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--pen);outline-offset:2px}
+pre,.scroll{overflow-x:auto}.scroll a{flex:none}pre{background:var(--field);padding:12px 14px;border-radius:8px;font:14px/1.5 "JetBrains Mono",monospace;white-space:pre}code{font-family:"JetBrains Mono",monospace;font-size:.92em;overflow-wrap:anywhere}
+table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--soft);font-weight:600}
+.note{background:var(--field);padding:14px 18px;border-radius:10px;margin:16px 0}.small{font-size:14px;color:var(--soft)}[hidden]{display:none!important}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0 3px 8.5em}.stack td::before{content:attr(data-l);float:left;width:8em;margin-left:-8.5em;color:var(--soft)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--hero);display:flex;gap:4px;padding:8px max(5vw,12px);scrollbar-width:none}
+nav a{color:#fff;text-decoration:none;padding:10px 13px;border-radius:22px;font-weight:500;font-size:15px}nav a[aria-current]{background:#fff;color:#b3123f}
+</style>
+<nav class="scroll" aria-label="Разделы">
+<a href="#start">Старт</a><a href="#tipo">ЕНТ ТиПО</a><a href="#full">Полное ЕНТ</a><a href="#plan">План</a><a href="#theory">Теория</a><a href="#test">Тренажёр</a><a href="#aitu">AITU</a><a href="#aet">Тест AET</a><a href="#spec">Специальности</a><a href="#calc">Калькулятор</a><a href="#src">Источники</a>
+</nav>
+<main>
+
+<section id="v-start" data-v>
+<style>
+.hero{background:var(--hero);color:#fff}.hero .in{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(24px,4vw,56px);align-items:center}
+.hero p{font-size:18px}.sheet{background:#fff;color:#24202a;border-radius:8px;padding:clamp(14px,2vw,24px);transform:rotate(1.2deg);box-shadow:14px 16px 0 rgb(0 0 0/.18)}
+.sheet h3{margin:0 0 8px;color:#b3123f;font-size:16px}.bub{display:grid;grid-template-columns:repeat(10,1fr);gap:6px;margin-bottom:16px}
+.bub i{aspect-ratio:1;border:2px solid #d9487a;border-radius:50%;display:grid;place-items:center;font:600 13px "Golos Text",sans-serif;color:#b3123f}.bub i.f{background:#34303a;border-color:#34303a;color:#fff}.bub i.y{background:#ffc629;border-color:#e0a800;color:#24202a}
+.keys{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.hero .btn:not(.pri){color:#fff;border-color:#fff}
+@media(max-width:760px){.hero .in{grid-template-columns:1fr}.sheet{margin-right:10px}}
+</style>
+<div class="band hero"><div class="in">
+<div><h1>После колледжа на Software Engineering сдают 60 заданий, а не 120</h1>
+<p>Если ваша специальность родственная и вы идёте на грант, предметов всего два: математика и основы алгоритмизации и программирования. Чтобы подать на грант в Astana IT University, нужно 45 баллов из 70 и сданный тест AET.</p>
+<div class="keys"><a class="btn pri" href="#test">Пройти пробный тест</a><a class="btn" href="#plan">Открыть план</a></div></div>
+<div class="sheet" role="img" aria-label="Бланк: 20 заданий по математике на 20 баллов и 40 заданий по алгоритмизации на 50 баллов">
+<h3>Математика: 20 заданий, 20 баллов</h3><div class="bub" id="b1"></div>
+<h3>Алгоритмизация: 40 заданий, 50 баллов</h3><div class="bub" id="b2"></div>
+<div style="font-size:14px">Белые и серые кружки дают по 1 баллу, жёлтые до 2 баллов (несколько верных ответов). Время: 120 минут.</div>
+</div></div></div>
+
+<style>.wiz{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,56px)}.wiz fieldset{border:0;padding:0;margin:0 0 18px}.wiz legend{font-weight:600;margin-bottom:8px}.chips{display:flex;flex-wrap:wrap;gap:8px}.chips button[aria-pressed=true]{background:var(--red);color:var(--bg)}
+#wout{background:var(--field);border-radius:12px;padding:20px 22px}#wout h3{margin-top:0;font-size:23px}@media(max-width:760px){.wiz{grid-template-columns:1fr}}</style>
+<div class="band"><div class="in"><h2>Какой экзамен нужен именно вам</h2>
+<div class="wiz"><div id="wq"></div><div id="wout" aria-live="polite"></div></div>
+<p class="small">«Родственная» значит, что ваша специальность в колледже входит в официальный список родственных направлений для выбранной группы программ. Проверьте это первым делом: список лежит на сайте НЦТ в разделе «Предметы», подтвердить может приёмная комиссия по телефону +7 (7172) 64-57-10.</p></div></div>
+
+<style>.steps{list-style:none;padding:0;display:grid;gap:0}.steps li{display:grid;grid-template-columns:minmax(120px,190px) 1fr;gap:18px;padding:16px 0;border-top:2px solid var(--line);max-width:none;margin:0}.steps b{color:var(--red);font-size:18px;line-height:1.3}@media(max-width:560px){.steps li{grid-template-columns:1fr;gap:4px}}</style>
+<div class="band" style="background:var(--field)"><div class="in"><h2>Путь от сегодня до зачисления</h2>
+<ol class="steps">
+<li><b>Сейчас</b><span>Узнать точный код и название своей специальности в колледже и позвонить в AITU: родственна ли она группе B057 или B044. От ответа зависит, какие предметы учить.</span></li>
+<li><b>Январь — апрель</b><span>Учить два предмета по плану, каждый день немного английского: AET без него не сдать.</span></li>
+<li><b>10–25 апреля</b><span>Подать заявление на ЕНТ ТиПО на app.testcenter.kz. Оплата 5 640 ₸ в течение часа после заявки (Kaspi QR или карта).</span></li>
+<li><b>10 мая — 10 июля</b><span>Сдать ЕНТ ТиПО. Дату выбирайте пораньше, чтобы осталось время на AET.</span></li>
+<li><b>До 9 июля</b><span>Сдать AET. Без него университет не появится в списке при подаче на грант.</span></li>
+<li><b>Июль</b><span>Подать на конкурс грантов через eGov. В 2026 году заявки принимали с 13 по 20 июля, итоги вышли до 10 августа.</span></li>
+<li><b>До 24 августа</b><span>Загрузить документы в приложение My DU и лично отдать оригиналы в приёмную комиссию.</span></li>
+</ol>
+<p class="small">Сроки ЕНТ — с сайта НЦТ. Дата 9 июля, приём до 24 августа и даты грантов относятся к набору 2026 года; даты на 2027 год университет ещё не публиковал, проверьте их весной.</p></div></div>
+</section>
+
+<section id="v-tipo" data-v hidden><div class="band"><div class="in">
+<h1>ЕНТ ТиПО: сокращённый экзамен после колледжа</h1>
+<p>Его сдают выпускники колледжей, которые идут на <b>грант</b> по родственной специальности на программу с сокращённым сроком обучения. Истории Казахстана, грамотности чтения и математической грамотности здесь нет.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Часть</th><th>Заданий</th><th>Баллов</th><th>Как устроено</th></tr></thead><tbody>
+<tr><td>Общепрофессиональная</td><td>20</td><td>20</td><td>Один верный ответ из четырёх</td></tr>
+<tr><td>Специальная, блок 1</td><td>20</td><td>20</td><td>Один верный ответ из четырёх</td></tr>
+<tr><td>Специальная, блок 2</td><td>10</td><td>20</td><td>Один или несколько верных ответов, до 2 баллов за задание</td></tr>
+<tr><td>Специальная, блок 3</td><td>10</td><td>10</td><td>Ситуационные задачи</td></tr>
+<tr><td><b>Всего</b></td><td><b>60</b></td><td><b>70</b></td><td>120 минут, в среднем 2 минуты на задание</td></tr></tbody></table></div>
+<h2 style="margin-top:36px">Какие предметы на вашу программу</h2>
+<table class="stack"><thead><tr><th>Программа</th><th>20 заданий</th><th>40 заданий</th><th>Порог AITU</th></tr></thead><tbody>
+<tr><td><b>Software Engineering</b>, B057</td><td>Математика</td><td>Основы алгоритмизации и программирования</td><td>45 из 70</td></tr>
+<tr><td><b>IT Management</b>, B044</td><td>Основы экономики</td><td>Менеджмент</td><td>35 из 70</td></tr>
+<tr><td>Cybersecurity, B058</td><td>Математика</td><td>Информатика</td><td>45 из 70</td></tr></tbody></table>
+<div class="note"><b>Информатика и география сюда не входят.</b> Они нужны, только если специальность неродственная и вы сдаёте полное ЕНТ. Математика нужна для Software Engineering в обоих вариантах, поэтому начинать с неё безопасно.</div>
+<h3>Пороги</h3><ul><li>По стране: 25 баллов из 70 и не меньше 5 по каждой дисциплине. Для педагогических направлений 35, для сестринского дела и фармации 70.</li><li>Вуз может поставить порог выше. В AITU это 45 для B057 и 35 для B044.</li><li>Порог даёт право участвовать в конкурсе, но не гарантирует грант.</li></ul>
+<h3>Насколько реально получить грант</h3>
+<p>В 2026 году на сокращённую форму в AITU выдали 58 грантов по всем направлениям вместе. Самый низкий балл среди получивших 39, средний по списку (медиана) 49 из 70. По стране на B057 на 2026–2027 год выделили 300 грантов на сокращённый срок.</p>
+<div class="note">По B044 (IT Management) в списке госзаказа, который публикует ВКТУ, грантов на сокращённый срок не указано, хотя AITU называет порог 35 для гранта. Спросите приёмную комиссию, были ли такие гранты в 2026 году.</div>
+<h3>Если учиться платно</h3><p>На родственную специальность платно берут без ЕНТ: приёмная комиссия проводит вступительное собеседование. AET всё равно нужен. В таблице AITU для платного обучения тоже стоят пороги 45 и 35; уточните у комиссии, как они применяются без ЕНТ.</p>
+<h3>Сроки и попытки</h3><p>Регистрация 10–25 апреля, тестирование 10 мая — 10 июля. Это основное окно года, январское и мартовское ЕНТ для сокращённой формы не подходят. Сертификат действует до 31 декабря года сдачи.</p>
+<h3>Бесплатный официальный пробник</h3><p>НЦТ даёт бесплатное пробное ЕНТ ТиПО на <a href="https://prob-ent.testcenter.kz">prob-ent.testcenter.kz</a>. Там же, на сайте НЦТ в разделе «Подготовка к тестированию», лежат архивы спецификаций <b>В057</b> и <b>В044</b>: в них точный список тем и рекомендованные учебники. Скачайте свой архив и сверьте с темами на этом сайте.</p>
+</div></div></section>
+
+<section id="v-full" data-v hidden><div class="band"><div class="in">
+<h1>Полное ЕНТ: 120 заданий, 140 баллов, 4 часа</h1>
+<p>Нужно, если специальность колледжа неродственная или вы хотите на полный срок обучения. В 2027 году формат не меняется.</p>
+<style>.bar{display:grid;grid-template-columns:minmax(120px,220px) 1fr;gap:12px;align-items:center;margin:8px 0}.bar span:last-child{display:flex;align-items:center;gap:10px;font-weight:600}.bar u{display:block;height:26px;background:var(--red);border-radius:3px}</style>
+<h3>Сколько баллов даёт каждый предмет</h3>
+<div class="bar"><span>История Казахстана, 20 заданий</span><span><u style="width:28%"></u>20</span></div>
+<div class="bar"><span>Грамотность чтения, 10</span><span><u style="width:14%"></u>10</span></div>
+<div class="bar"><span>Математическая грамотность, 10</span><span><u style="width:14%"></u>10</span></div>
+<div class="bar"><span>Профильный 1, 40</span><span><u style="width:70%"></u>50</span></div>
+<div class="bar"><span>Профильный 2, 40</span><span><u style="width:70%"></u>50</span></div>
+<h3>Как устроен профильный предмет</h3><ul><li>25 заданий с одним верным ответом, по 1 баллу.</li><li>5 заданий к одному общему тексту, таблице или графику, по 1 баллу.</li><li>5 заданий с одним или несколькими верными ответами, до 2 баллов.</li><li>5 заданий на соответствие, до 2 баллов.</li></ul>
+<h3>Пары предметов и пороги AITU (набор 2026 года)</h3>
+<table class="stack"><thead><tr><th>Программа</th><th>Профильные</th><th>Платно</th><th>На грант</th></tr></thead><tbody>
+<tr><td><b>Software Engineering</b></td><td>Математика и информатика</td><td>70</td><td>100</td></tr><tr><td><b>IT Management</b></td><td>Математика и география</td><td>70</td><td>75</td></tr></tbody></table>
+<p>Минимумы по предметам: 5 баллов по истории и каждому профильному, 3 балла по грамотности чтения и математической грамотности. Общий порог по стране 50, для национальных вузов 65.</p>
+<div class="note"><b>Порог и реальный балл — разные вещи.</b> На B057 в AITU в 2026 году выдали около 1 000 грантов, минимальный балл 100, медиана 110. На B044 в 2025 году грантов было всего 9, минимальный балл 99.</div>
+<h3>Четыре окна в 2027 году</h3>
+<table class="stack"><thead><tr><th>Окно</th><th>Заявление</th><th>Тест</th><th>Для чего</th></tr></thead><tbody>
+<tr><td>Январское</td><td>20–30 декабря 2026, до 18:00</td><td>10 января — 10 февраля</td><td>Платное обучение</td></tr>
+<tr><td>Мартовское</td><td>15–25 февраля</td><td>1 марта — 6 апреля</td><td>Платное обучение</td></tr>
+<tr><td><b>Основное</b></td><td>10–25 апреля</td><td>10 мая — 10 июля</td><td>Конкурс грантов</td></tr>
+<tr><td>Августовское</td><td>25 июля — 5 августа</td><td>10–20 августа</td><td>Платное обучение</td></tr></tbody></table>
+<p class="small">Январские даты объявлены официально. Остальные стоят в действующих правилах, НЦТ может их уточнить. Стоимость 5 640 ₸.</p>
+<h3>Что в программе</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Предмет</th><th>Разделы спецификации</th></tr></thead><tbody>
+<tr><td>Математика</td><td>Числа; уравнения; системы уравнений; неравенства; системы неравенств; последовательности; математическое моделирование и анализ; планиметрия; стереометрия; векторы и преобразования в пространстве</td></tr>
+<tr><td>Информатика</td><td>Компьютерные системы; информационные процессы; компьютерное мышление (алгоритмы на Python); аппаратное и программное обеспечение; базы данных и SQL; информационные объекты и веб-проектирование</td></tr>
+<tr><td>География</td><td>Методы исследований; картография и геоинформатика; физическая география и геоэкология; социальная география; экономическая география; страноведение и геополитика; глобальные проблемы</td></tr></tbody></table></div>
+<p class="small">Разделы приведены по действующей спецификации. На 2027 год отдельные спецификации ещё не вышли.</p>
+</div></div></section>
+
+<section id="v-plan" data-v hidden><div class="band"><div class="in">
+<h1>План на 20 недель</h1><p>По 60–90 минут в день, шесть дней в неделю. Отмечайте сделанное: отметки сохраняются в этом браузере.</p>
+<style>.ctl{display:flex;flex-wrap:wrap;gap:14px;align-items:end;margin:18px 0}.ctl label{display:grid;gap:4px;font-weight:600}select,input[type=date],input[type=number],textarea{min-height:44px;padding:8px 12px;border:2px solid var(--line);border-radius:8px;background:var(--bg)}
+.prog{height:16px;background:var(--field);border-radius:8px;overflow:hidden}.prog i{display:block;height:100%;background:var(--pen)}
+.wk{display:grid;grid-template-columns:170px 1fr;gap:18px;padding:18px 0;border-top:2px solid var(--line)}.wk h3{margin:0}.wk.now{background:var(--field);margin-inline:-14px;padding-inline:14px;border-radius:10px}
+.ck{display:flex;gap:12px;align-items:flex-start;padding:7px 0;min-height:44px;cursor:pointer}.ck input{appearance:none;flex:none;width:26px;height:26px;margin:0;border:2px solid var(--red);border-radius:50%;cursor:pointer}.ck input:checked{background:var(--fill);border-color:var(--fill);box-shadow:inset 0 0 0 4px var(--bg)}.ck input:checked+span{color:var(--soft)}@media(max-width:600px){.wk{grid-template-columns:1fr;gap:6px}}</style>
+<div class="ctl"><label>Маршрут<select id="track"><option value="se">Software Engineering, ЕНТ ТиПО</option><option value="im">IT Management, ЕНТ ТиПО</option><option value="fse">Software Engineering, полное ЕНТ</option><option value="fim">IT Management, полное ЕНТ</option></select></label><label>Начало<input type="date" id="pstart"></label></div>
+<div class="prog"><i id="pbar"></i></div><p id="pinfo"></p><div id="weeks"></div>
+<h2 style="margin-top:40px">Как проходит один учебный день</h2>
+<ol><li><b>10 минут.</b> Повторите вчерашние ошибки в тренажёре.</li><li><b>25 минут.</b> Одна тема теории с выпиской формул от руки.</li><li><b>30 минут.</b> 15–20 заданий по этой теме.</li><li><b>15 минут.</b> Английский: слова, чтение или аудио.</li></ol>
+<h2 style="margin-top:36px">Тактика на самом экзамене</h2>
+<ul><li>Первый проход: только то, что решается сразу. Долгие задания отмечайте и возвращайтесь.</li><li>По времени: 35 минут на первый предмет, 70 на второй, 15 на проверку.</li><li>В заданиях с несколькими ответами проверяйте каждый вариант отдельно, как «верно или неверно».</li><li>Не оставляйте пустых ответов: в правилах формата вычитания баллов за ошибку не указано.</li><li>В заданиях с кодом заведите таблицу значений переменных по шагам.</li></ul>
+<h2 style="margin-top:36px">Перенести прогресс на другое устройство</h2>
+<p>Скопируйте код здесь и вставьте его на другом телефоне или компьютере.</p><div class="ctl"><button id="cpy">Скопировать код</button><label>Код прогресса<input id="code" autocomplete="off" style="min-height:44px;padding:8px 12px;border:2px solid var(--line);border-radius:8px;background:var(--bg);width:min(320px,80vw)"></label><button id="rst">Загрузить</button></div><p id="cmsg" role="status"></p>
+</div></div></section>
+
+<section id="v-theory" data-v hidden><div class="band"><div class="in">
+<h1>Теория по предметам</h1><p>Конспекты по темам. Прочитали и поняли — отметьте тему и сразу решите задания.</p>
+<style>.subj{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}.subj button[aria-pressed=true]{background:var(--red);color:var(--bg)}#thnote{margin:0 0 16px}
+details{border-top:2px solid var(--line)}details:last-of-type{border-bottom:2px solid var(--line)}summary{cursor:pointer;padding:16px 0;font-weight:600;font-size:19px;min-height:44px}summary .d{color:var(--ok);font-size:15px}.tb{padding-bottom:18px}.tb p{margin:8px 0}</style>
+<label class="small" for="q">Поиск по всем темам</label><br><input id="q" type="search" placeholder="Например: логарифм" style="min-height:44px;padding:8px 14px;border:2px solid var(--line);border-radius:22px;background:var(--bg);width:min(420px,100%)">
+<div class="subj" id="ths"></div><p id="thnote" class="small"></p><div id="th"></div></div></div></section>
+
+<section id="v-test" data-v hidden><div class="band"><div class="in">
+<style>.opt{display:flex;gap:14px;width:100%;text-align:left;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font-weight:400;padding:12px 14px;margin:8px 0;align-items:flex-start}.opt::before{content:"";flex:none;width:22px;height:22px;border:2px solid var(--red);border-radius:50%;margin-top:1px}.opt.on::before{background:var(--fill);border-color:var(--fill)}.opt.on{border-color:var(--fill)}.opt.good{border-color:var(--ok);border-width:3px}.opt.bad{border-color:var(--red);border-style:dashed}.opt:disabled{cursor:default}.opt em{font-style:normal;font-weight:600;margin-left:auto;font-size:14px}
+.tgrid{display:grid;grid-template-columns:repeat(auto-fill,44px);gap:6px;margin:18px 0}.tgrid button{width:44px;height:44px;padding:0;border-radius:50%;font-size:15px}.tgrid .a{background:var(--fill);color:var(--bg);border-color:var(--fill)}.tgrid .g{background:var(--ok);border-color:var(--ok);color:var(--bg)}.tgrid .b{border-style:dashed}.tgrid [aria-current]{outline:3px solid var(--pen);outline-offset:1px}
+.tb2{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;align-items:center}.timer{font:600 22px "JetBrains Mono",monospace}.q{font-size:18px;margin:14px 0}.ctx{background:var(--field);padding:14px 18px;border-radius:10px}.big{font-size:clamp(48px,9vw,84px);font-weight:800;line-height:1;color:var(--red)}
+.modes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:clamp(20px,3vw,40px)}.modes>div{border-top:4px solid var(--red);padding-top:14px}.modes h3{margin-top:0}</style>
+<div id="thome"><h1>Тренажёр и пробный экзамен</h1><p>Задания составлены для этого сайта в формате ЕНТ, это не реальные варианты НЦТ. Часть заданий генерируется заново, поэтому варианты не повторяются.</p>
+<div class="modes" style="margin-top:22px"><div><h3>Пробный экзамен</h3><p>60 заданий, 120 минут, подсчёт из 70. Ответы видны только в конце.</p><p><button class="pri" data-exam="se">Software Engineering</button></p><p><button data-exam="im">IT Management</button></p></div>
+<div><h3>Тренировка по предмету</h3><p>Разбор сразу после ответа.</p><p><label>Предмет<br><select id="tsub" style="width:100%"></select></label></p><p><label>Количество<br><select id="tn" style="width:100%"><option>10</option><option selected>15</option><option>25</option></select></label></p><button id="tgo">Начать</button></div>
+<div><h3>Работа над ошибками</h3><p id="errinfo"></p><button id="ego">Решить ошибки</button><h3 style="margin-top:24px">Последние результаты</h3><div id="hist"></div></div></div></div>
+<div id="trun" hidden></div></div></div></section>
+
+<section id="v-aitu" data-v hidden><div class="band"><div class="in">
+<h1>Astana IT University</h1><p>IT-университет в Астане на территории EXPO, работает с 2019 года. Обучение <b>полностью на английском</b>, бакалавриат длится <b>3 года</b>: студенты учатся до июля и быстрее набирают кредиты.</p>
+<table class="stack"><thead><tr><th>Вопрос</th><th>Ответ</th></tr></thead><tbody>
+<tr><td>Стоимость</td><td>2 500 000 ₸ в год на всех программах бакалавриата (2026–2027)</td></tr>
+<tr><td>Скидки</td><td>Есть, условия описаны в «Положении о порядке предоставления грантов и скидок» на сайте вуза. Например, платникам без долгов с GPA от 3.2 обещают скидку 30%</td></tr>
+<tr><td>Общежитие</td><td>Три дома студентов в ЖК EXPO Residence, 15 минут от университета</td></tr>
+<tr><td>Военная кафедра</td><td>Есть, офицер или сержант запаса, доступна и на гранте, и платно</td></tr>
+<tr><td>Зачисление</td><td>20 июня — 25 августа, документы принимают до 24 августа (2026 год)</td></tr>
+<tr><td>Приёмная комиссия</td><td>+7 (7172) 64-57-10, info@astanait.edu.kz</td></tr></tbody></table>
+<h2 style="margin-top:36px">Документы</h2>
+<div id="docs"></div>
+<p class="small">Список с сайта AITU для конкурса грантов. Для зачисления могут попросить медицинские справки и фото: полный перечень смотрите на странице «Поступление после колледжа».</p>
+<h2 style="margin-top:36px">Как подать документы</h2>
+<ol><li>Сдать ЕНТ и AET.</li><li>Зарегистрироваться в приложении <b>My DU</b> и загрузить документы.</li><li>Дождаться предварительного одобрения комиссии.</li><li>Выбрать дату и лично привезти оригиналы. Одной загрузки в приложение для зачисления недостаточно.</li></ol>
+<h2 style="margin-top:36px">Что спросить у приёмной комиссии</h2>
+<ul><li>Моя специальность в колледже (назовите код) родственна группе B057 или B044?</li><li>Сколько будет длиться обучение по сокращённой форме и какие предметы перезачтут?</li><li>Были ли в 2026 году гранты на IT Management по сокращённой форме?</li><li>До какой даты сдавать AET для грантов в 2027 году?</li><li>Нужно ли ЕНТ, если иду платно по родственной специальности?</li></ul>
+<div class="note">«Айту» иногда называют и <b>МУИТ (IITU)</b> в Алматы. Это другой вуз. Группы B057 и B044 и предметы ЕНТ у них общие, а пороги, цена и внутренний экзамен свои. Данные на этом сайте только про Astana IT University.</div>
+</div></div></section>
+
+<section id="v-aet" data-v hidden><div class="band"><div class="in">
+<h1>AET: без него в AITU не поступить</h1>
+<p>AITU Excellence Test — внутренний экзамен университета. Онлайн, на компьютере с веб-камерой и прокторингом. Стоит 3 000 ₸, даётся <b>две попытки</b>, каждая платная.</p>
+<div class="note"><b>После двух провалов теряется право учиться в AITU</b> и платно, и на гранте. Не идите «просто попробовать»: сначала решите пробные тесты дома.</div>
+<style>.sc{display:flex;height:44px;border-radius:6px;overflow:hidden;font-weight:600;font-size:14px;margin:10px 0}.sc span{display:grid;place-items:center;text-align:center;line-height:1.15}.sc span:nth-child(1){background:var(--line);color:var(--ink)}.sc span:nth-child(2){background:var(--pen);color:#24202a}.sc span:nth-child(3){background:var(--ok);color:var(--bg)}</style>
+<h3>Модуль 1. Английский: 50 вопросов, 60 минут</h3><div class="sc"><span style="width:39%">0–19</span><span style="width:20%">20–29</span><span style="width:41%">30–50</span></div>
+<ul><li>0–19: пересдача.</li><li>20–29: только платно и с курсами английского в AITU, на грант подать нельзя.</li><li><b>30–50: можно подавать на грант.</b></li></ul>
+<h3>Модуль 2. Основы компьютерных наук и логика: 50 вопросов, 60 минут</h3><div class="sc"><span style="width:20%">0–9</span><span style="width:29%">10–24</span><span style="width:51%">25–50</span></div>
+<ul><li>0–9: пересдача.</li><li>10–24: только платно и с курсами, на грант подать нельзя.</li><li><b>25–50: модуль сдан.</b></li></ul>
+<h3>Правила</h3><ul><li>Баллы двух модулей не складываются, у каждого свой порог.</li><li>Если провален один модуль, пересдают только его.</li><li>Для гранта AET надо сдать до 9 июля (правило набора 2026 года).</li><li>Нужны и ЕНТ, и AET: одного AET недостаточно.</li></ul>
+<h3>Кто освобождён</h3><ul><li>От английского: IELTS от 5.5, TOEFL ITP от 460, TOEFL iBT от 46, выпускники AITU Foundation.</li><li>От второго модуля: призёры AITU iCode (сертификат действует только на ближайший набор) и выпускники AITU Foundation по информатике.</li></ul>
+<h2 style="margin-top:36px">Как готовиться</h2><p>Для 30 из 50 по английскому нужен уверенный B1 и выше. Это ориентир этого сайта, университет уровень не указывает. Второй модуль сильно пересекается с алгоритмизацией и информатикой, поэтому подготовка к ЕНТ работает и на него.</p>
+<p><button class="pri" data-sub="en">Тренировать английский</button> <button data-sub="logic">Тренировать логику</button></p>
+</div></div></section>
+
+<section id="v-spec" data-v hidden><div class="band"><div class="in">
+<h1>Software Engineering или IT Management</h1><p>Первая программа учит создавать программы, вторая — управлять продуктами, проектами и людьми, которые их создают.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Сравнение</th><th>Software Engineering</th><th>IT Management</th></tr></thead><tbody>
+<tr><td>Код</td><td>6B06102, группа B057</td><td>6B04101, группа B044</td></tr>
+<tr><td>Степень</td><td>Бакалавр в области ИКТ</td><td>Бакалавр бизнеса и управления</td></tr>
+<tr><td>ЕНТ ТиПО</td><td>Математика + основы алгоритмизации</td><td>Основы экономики + менеджмент</td></tr>
+<tr><td>Полное ЕНТ</td><td>Математика + информатика</td><td>Математика + география</td></tr>
+<tr><td>Гранты</td><td>Около 1 000 в AITU в 2026 году (полная форма)</td><td>9 в AITU в 2025 году (полная форма)</td></tr>
+<tr><td>Кому подходит</td><td>Нравится писать код, искать ошибки, разбираться, как всё устроено</td><td>Нравится организовывать, считать выгоду, говорить с людьми и командой</td></tr></tbody></table></div>
+<h2 style="margin-top:36px">Software Engineering</h2>
+<h3>Что изучают</h3><ul><li><b>База:</b> введение в программирование 1 и 2, ООП, алгоритмы и структуры данных, базы данных, веб (фронтенд и бэкенд), архитектура ПО, компьютерные сети, информационная безопасность.</li><li><b>Математика:</b> математический анализ 1 и 2, линейная алгебра, дискретная математика, вероятность и статистика, вычислительная математика.</li><li><b>Старшие курсы:</b> операционные системы, облачные вычисления, тестирование и качество ПО, управление проектами.</li><li><b>По выбору:</b> мобильная разработка, разработка игр, машинное обучение, компьютерное зрение, блокчейн, NoSQL.</li></ul>
+<h3>Кем работают</h3><p>Инженер-программист, backend- и frontend-разработчик, мобильный разработчик, DevOps-инженер, тестировщик, архитектор IT-систем, блокчейн-технолог.</p>
+<h3>Что сделать до поступления</h3><ul><li>Уверенно писать на одном языке: Python, C++ или Java.</li><li>Сделать 2–3 небольших проекта и выложить на GitHub.</li><li>Решать по задаче в день на алгоритмы: массивы, строки, сортировки.</li></ul>
+<h2 style="margin-top:36px">IT Management</h2>
+<h3>Что изучают</h3><ul><li><b>IT:</b> Python, базы данных, корпоративная IT-архитектура, операционные системы и сети, машинное обучение для бизнеса.</li><li><b>Управление:</b> менеджмент и организация, управление проектами, продуктом, качеством, изменениями, IT-рисками и IT-сервисами, лидерство.</li><li><b>Бизнес:</b> микро- и макроэкономика, бухгалтерский учёт и финансы, бизнес-анализ, проектирование бизнес-процессов.</li><li><b>Математика:</b> математический анализ, линейная алгебра, вероятность и статистика.</li></ul>
+<h3>Кем работают</h3><p>Менеджер IT-проектов, продукт-менеджер, бизнес-аналитик, системный аналитик, IT-консультант, менеджер по цифровой трансформации, IT-директор.</p>
+<h3>Что сделать до поступления</h3><ul><li>Прочитать про Scrum и Kanban и провести так один учебный проект.</li><li>Освоить таблицы: формулы, сводные таблицы, графики.</li><li>Поработать организатором: мероприятие, команда, хакатон.</li></ul>
+<div class="note"><b>Если цель — грант после IT-колледжа, шансов больше на Software Engineering:</b> мест намного больше, а специальность колледжа скорее окажется родственной группе B057, чем управленческой B044. Перейти в управление проектами можно и с дипломом инженера.</div>
+</div></div></section>
+
+<section id="v-calc" data-v hidden><div class="band"><div class="in">
+<h1>Хватит ли баллов</h1><p>Введите результаты пробников. Калькулятор сравнит их с порогами AITU для набора 2026 года.</p>
+<style>.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,56px)}.cgrid label{display:grid;grid-template-columns:1fr 110px;gap:12px;align-items:center;margin:10px 0}@media(max-width:760px){.cgrid{grid-template-columns:1fr}}.lvl{position:relative;height:30px;background:var(--field);border-radius:4px;margin:30px 0 34px}.lvl i{display:block;height:100%;background:var(--fill);border-radius:4px;max-width:100%}.lvl b{position:absolute;top:-6px;bottom:-6px;border-left:3px solid var(--red)}.lvl b span{position:absolute;top:100%;transform:translateX(-50%);font-size:13px;white-space:nowrap;color:var(--red)}</style>
+<div class="ctl"><label>Маршрут<select id="ctrack"><option value="se">Software Engineering, ЕНТ ТиПО</option><option value="im">IT Management, ЕНТ ТиПО</option><option value="fse">Software Engineering, полное ЕНТ</option><option value="fim">IT Management, полное ЕНТ</option></select></label></div>
+<div class="cgrid"><div id="cin"></div><div id="cout" aria-live="polite"></div></div></div></div></section>
+
+<section id="v-src" data-v hidden><div class="band"><div class="in">
+<h1>Источники</h1><p>Данные собраны 25 декабря 2026 года. Перед подачей документов перепроверьте даты и пороги на официальных сайтах.</p>
+<h3>Официальные</h3><ul>
+<li><a href="https://testcenter.kz/?page_id=16204&lang=ru">НЦТ: формат ЕНТ для сокращённой формы</a></li>
+<li><a href="https://testcenter.kz/?page_id=16202&lang=ru">НЦТ: сроки и стоимость ЕНТ ТиПО</a></li>
+<li><a href="https://testcenter.kz/?page_id=16208&lang=ru">НЦТ: подготовка и спецификации ЕНТ ТиПО</a></li>
+<li><a href="https://testcenter.kz/?page_id=15562&lang=ru">НЦТ: предметы, перечень дисциплин и список родственных направлений</a></li>
+<li><a href="https://astanait.edu.kz/ru/admission-after-college">AITU: поступление после колледжа</a></li>
+<li><a href="https://astanait.edu.kz/ru/how-to-apply">AITU: поступление после школы, пороги полного ЕНТ</a></li>
+<li><a href="https://astanait.edu.kz/ru/aitu-excellence-test">AITU: экзамен AET</a></li>
+<li><a href="https://astanait.edu.kz/ru/bachelor">AITU: бакалавриат, стоимость, скидки</a></li>
+<li><a href="https://astanait.edu.kz/ru/Software-Engineering-bachelor">AITU: Software Engineering</a> и <a href="https://astanait.edu.kz/ru/itmanagement-bachelor">IT Management</a></li></ul>
+<h3>Новости и статистика</h3><ul>
+<li><a href="https://tengrinews.kz/newseducation/ent-2027-registratsiya-skolko-stoit-kakie-ballyi-nujnyi-615662/">Tengrinews: ЕНТ-2027, даты, стоимость, пороги</a></li>
+<li><a href="https://www.nur.kz/society/2469914-yanvarskoe-ent-v-kazahstane-chto-izmenitsya-dlya-abiturientov-v-2027-godu/">NUR.KZ: январское ЕНТ 2027</a></li>
+<li><a href="https://notabene.courses/university/grants/universities/522/">NotaBene: гранты AITU 2026</a></li>
+<li><a href="https://univision.kz/univ/119-astana-it-university/ball">Univision: проходные баллы AITU 2025</a></li>
+<li><a href="https://www.ektu.kz/matriculant/specialitylist.aspx?lang=cn">ВКТУ: число грантов на 2026–2027 год</a></li>
+<li><a href="https://bilim-plus.kz/ent/informatika">Bilim Plus: разделы спецификации по информатике</a></li>
+<li><a href="https://etalapker.kz/ru/universities/1255805">eTalapker: стоимость и скидка AITU</a></li>
+<li><a href="https://bil.tennet.kz/ru/universities/astana-it-university">BilApp: даты конкурса грантов 2026</a></li></ul>
+<h3>Чего здесь не хватает</h3><ul><li>Архив спецификации В057 с точным списком тем не прочитан: НЦТ выкладывает его архивом .rar. Темы по алгоритмизации, экономике и менеджменту взяты из обычной программы колледжа. Сверьте их со спецификацией.</li><li>Список родственных специальностей тоже лежит архивом, поэтому свою специальность проверьте сами.</li><li>Точный срок обучения на сокращённой форме в AITU на сайте вуза не указан.</li></ul>
+</div></div></section>
+</main>
+<footer class="band" style="background:var(--hero);color:#fff"><div class="in"><p style="margin:0">Учебный сайт, не связан с НЦТ и Astana IT University. Правила приёма могут измениться.</p></div></footer>
+<script src="js/theory.js"></script>
+<script src="js/questions.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
